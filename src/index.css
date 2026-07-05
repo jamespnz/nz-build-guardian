@@ -1,0 +1,6 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+/* Direct override for Navy */
+:root { background-color: #020C1B !important; color: #A8B2D1 !important; }
